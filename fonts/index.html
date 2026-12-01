@@ -27,13 +27,47 @@
 <p>This font is a pixel perfect recreation of real Dutch NS ICMm "Koploper" outside destination displays, verified with pictures of real Koploper trains :) Special thanks to dino.0412_, Maru and Roger for providing pictures as reference material for some of the letters.</p>
 <p>Note: Contains some but not all special characters. The ! is slightly modified from the original font as the original is asymetric and looks really weird. </p>
 <p>Special characters that are included: !, ", #, $ (the original font does not have a euro symbol sadly), %, &, ", (, ), *, +, komma, -, ., /, :, ;, <, =, >, ?, @, [, \, ], ^, _, `, {, |, }, ~, ←, ®, →, ✈,📞, ë,  ¿, and the Daniël logo by typing ⬤</p>
+<p>Regarding kerning: I kerned all characters for which I had picture references. The following letter combinations have been kerned:</p>
+<ul>
+  <li>In (Based on Niet Instappen)</li>
+  <li>Le (Based on Leeuwarden and Lelystad Centrum)</li>
+  <li>Ni (Based on Niet Instappen and Nijmegen)</li>
+  <li>Tr (based on Extra Trein)</li>
+  <li>Ve (based on Venlo)</li>
+  <li>Ze (based on Zandvoort aan Zee, but the kerning of the other letters in Zandvoort aan Zee were not properly visible in the reference picture)</li>
+  <li>dr (based on Dordrecht)</li>
+  <li>im (based on Bad Bentheim)</li>
+  <li>in (based on Groningen Europapark and Extra Trein)</li>
+  <li>ip (based on Schiphol Airport)</li>
+  <li>ir (based on Schiphol Airport)</li>
+  <li>jm (based on Nijmegen)</li>
+  <li>rd (based on Leeuwarden and Dordrecht and Almere Oostvaarders)</li>
+  <li>re (based on Utrecht Centraal and Utrecht Maliebaan and Dordrecht and Extra Trein and Almere Centrum and Dieren and Almere Oostvaarders)</li>
+  <li>rg (based on Zevenbergen)</li>
+  <li>ro (based on Groningen Europapark)</li>
+</ul>
+
+For the following destinations, I know that all letters all have just 1 pixel of spacing (so no kerning was necessary), based on reference pictures: 
+<ul> 
+  <li>Amersfoort Centraal</li>
+  <li>Den Bosch</li>
+  <li>Den Haag Centraal</li>
+  <li>Enkhuizen</li>
+  <li>Enschede</li>
+  <li>Putten</li>
+  <li>Zwolle</li>
+</ul>
+
+<p>For all destinations listed above, I have verified the kerning between all letters based on reference pictures. All characters in the font (apart from !) are pixel perfect based on the original bitmap of the font.</p>
+<p>This means that for some letter combinations, the kerning might not be exact as I assume a uniform spacing of 1 pixel between all other character combinations, as that appears to be the default on these screens.</p>
+<p>If you happen to have a picture with a destination that shows a letter combination that is not properly kerned by my font, please let me know, I love Koplopers and I want their font to be as accurate as possible :)</p> 
 
 <figure>
     <img src="/assets/images/dotmatrix/ICMm_Koersbord_Groningen_Europapark_v2_Koploper77.jpg"
          alt="ICMm dotmatrix display showing the text Groningen Europapark">
 
     <figcaption>
-        NS ICMm destination display showing Groningen Europapark, picture by me :) 
+        NS ICMm destination display showing Groningen Europapark. Notice how for the second "n" in Groningen, there are 2 pixels of free space between the i and the n, but 1 pixel between the n and the g. Similarly, notice how between the r and the o, there are 0 pixels of free space. My font accurately represents these kerning nuances. The picture was taken by me :) 
     </figcaption>
 </figure>
 
@@ -51,7 +85,7 @@
 
 <button type="button" id="myFontReset">Clear text</button>
 
-<a class="font-download" href="/assets/fonts/ICMm%20Koersbord%20v23-v2.ttf" download>
+<a class="font-download" href="/assets/fonts/ICMm/ICMm Koersbord v26 correctemap_kerned_v2.ttf" download>
   Download the font
 </a>
 
@@ -186,7 +220,7 @@ figcaption {
 
 @font-face {
   font-family: "ICMmKoersbord";
-  src: url("/assets/fonts/ICMm%20Koersbord%20v23-v2.ttf") format("truetype");
+  src: url("/assets/fonts/ICMm/ICMm Koersbord v26 correctemap_kerned_v2.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
