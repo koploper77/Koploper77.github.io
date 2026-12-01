@@ -1,0 +1,63 @@
+
+lookup kernHorizontalKerninginLatinlookup0 {
+  lookupflag 0;
+    pos \L \e -120;
+    pos \e \7 -120;
+    pos \F \e -120;
+    pos \k \e -120;
+    pos \W \* -120;
+    pos \4 \2 -120;
+    pos \o \7 -120;
+    pos \r \7 -120;
+    pos \K \e -120;
+    pos \K \o -120;
+    pos \W \o -161;
+    pos \O \w 0;
+    pos \. \T -120;
+    pos \T \p -120;
+    pos \T \Q -120;
+    pos \T \O -120;
+    pos \F \o -88;
+    pos \Y \a -120;
+    pos \Y \e -120;
+    pos \A \Y -120;
+    pos \Y \o -120;
+    pos \Y \a -120;
+    pos \V \A -120;
+    pos \F \u -91;
+    pos \W \a -120;
+    pos \W \o -161;
+    pos \W \e -161;
+    pos \L \o -145;
+    pos \V \o -120;
+    pos \T \a -120;
+    pos \T \e -120;
+    pos \T \o -120;
+    pos \V \a -120;
+    pos \Z \e 94;
+    pos \i \m 94;
+    pos \r \g -119;
+    pos \j \m 94;
+    pos \T \r -120;
+    pos \d \r 94;
+    pos \I \n 94;
+    pos \N \i 94;
+    pos \i \r 94;
+    pos \i \p 94;
+    pos \r \d -120;
+    pos \L \e -145;
+    pos \V \e -120;
+    pos \r \e -120;
+    pos \i \n 94;
+    pos \r \o -120;
+} kernHorizontalKerninginLatinlookup0;
+
+feature kern {
+  script DFLT;
+     language dflt ;
+      lookup kernHorizontalKerninginLatinlookup0;
+  script latn;
+     language dflt ;
+      lookup kernHorizontalKerninginLatinlookup0;
+
+} kern;
