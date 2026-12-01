@@ -28,6 +28,15 @@
 <p>Note: Contains some but not all special characters. The ! is slightly modified from the original font as the original is asymetric and looks really weird. </p>
 <p>Special characters that are included: !, ", #, $ (the original font does not have a euro symbol sadly), %, &, ", (, ), *, +, komma, -, ., /, :, ;, <, =, >, ?, @, [, \, ], ^, _, `, {, |, }, ~, ←, ®, →, ✈,📞, ë,  ¿, and the Daniël logo by typing ⬤</p>
 
+<figure class="image">
+    <img src="/assets/images/dotmatrix/ICMm_Koersbord_Groningen_Europapark_v2_Koploper77.jpg"
+         alt="ICMm dotmatrix display showing the text Groningen Europapark">
+
+    <figcaption>
+        NS ICMm destination display showing Groningen Europapark, picture by me :) 
+    </figcaption>
+</figure>
+
 <div class="font-card">
 
 <h3>Try the font!</h3>
@@ -42,7 +51,7 @@
 
 <button type="button" id="myFontReset">Clear text</button>
 
-<a class="font-download" href="/assets/fonts/ICMm%20Koersbord%23-v2.ttf" download>
+<a class="font-download" href="/assets/fonts/ICMm%20Koersbord%20v23-v2.ttf" download>
   Download the font
 </a>
 
@@ -148,6 +157,35 @@ Type text here..."></textarea>
 
 <style>
 
+/* Center all main page content, excluding header and footer */
+body > h1,
+body > h2,
+body > h3,
+body > p,
+body > figure,
+body > .font-card {
+    text-align: center;
+}  
+
+.image {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.image img {
+    max-width: 25%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.image figcaption {
+    margin-top: 10px;
+    font-size: 0.9em;
+    font-style: italic;
+    color: #aaa;
+}
+
 @font-face {
   font-family: "ICMmKoersbord";
   src: url("/assets/fonts/ICMm%20Koersbord%20v23-v2.ttf") format("truetype");
@@ -202,6 +240,7 @@ Type text here..."></textarea>
   gap: 12px;
   margin: 15px 0;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .font-controls input {
