@@ -151,7 +151,7 @@ Type text here..."></textarea>
 
 <button type="button" id="myFontReset_MS96">Clear text</button>
 
-<a class="font-download" href="/assets/fonts/NMBS%20MS96%20Koersbord%20Binnenkant%20v26_correctmap_kerned_v22.ttf" download>
+<a class="font-download" href="/assets/fonts/NMBS_MS96_Koersbord_Binnenkant_v26_correctmap.ttf" download>
   Download the font
 </a>
 
@@ -215,6 +215,34 @@ Type text here..."></textarea>
 
 </div>
 
+<h2>DB Dosto dotmatrix font</h2>
+
+<p>A replica of the font used inside Dosto double decker trains. Unfortunately, different fonts are used for the same type. There is a variant where the 0's have a / inside them and the numbers are slightly different, and there is a version where the distance between letters is 1 or 2 pixels.</p>
+<p>I chose to make the version with 2 pixels between letters, I think depending on the length of the text it switches to 1 pixel distance but I haven't been able to confirm this.</p>
+<p>Most characters are pixel accurate and based on the displays on RE13 DB Dosto's. The characters "F", "T", "G", "U", "O", "X", "L", "I", "C", "p" and "ê" were drawn based on pictures of CFL dosto's.</p>
+<p>The characters "P", "Z", "Q", "J", "Y", "q", "j", "v", "z", "w", "à", "!", "-", "?", "," and " ' " are guesses unfortunately, if anyone has reference material for these trains please let me know :)</p>
+<p>One quirk about this font is that the "ü" character is wider than the "u", this is not a mistake on my end it really looks like that based on pictures of the exact same display.</p>
+<p>The font has no kerning, but based on all my reference material that should be accurate.</p>
+
+<div class="font-card">
+
+  <textarea id="myFontText_Dosto" spellcheck="false" placeholder="Type text here..."></textarea>
+
+  <div class="font-controls">
+    <label for="myFontSize_Dosto">Font size:</label>
+    <input type="range" id="myFontSize_Dosto" min="12" max="100" value="36">
+    <span id="myFontSizeValue_Dosto">36px</span>
+  </div>
+
+  <button type="button" id="myFontReset_Dosto">Clear text</button>
+
+  <a class="font-download"
+     href="/assets/fonts/Dosto/DB_Dosto_korte_tekst_v3.ttf"
+     download>
+    Download the font
+  </a>
+
+</div>
 
 <style>
 
@@ -332,7 +360,7 @@ figcaption {
 /* NMBS MS96 interior display font */
 @font-face {
   font-family: "MS96Binnenkant";
-  src: url("/assets/fonts/NMBS%20MS96%20Koersbord%20Binnenkant%20v26 correctemap_kerned_v22.ttf") format("truetype");
+  src: url("/assets/fonts/NMBS_MS96_Koersbord_Binnenkant_v26_correctmap.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -440,6 +468,42 @@ figcaption {
   text-shadow:
     0.2px -0.2px 0 #39FF14,
     0 0 0.5px #39FF14;
+}
+
+
+/* DB Dosto dotmatrix font */
+@font-face {
+  font-family: "DBDosto";
+  src: url("/assets/fonts/Dosto/DB_Dosto_korte_tekst_v3.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* DB Dosto tester */
+#myFontText_Dosto {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 180px;
+  padding: 15px;
+
+  font-family: "DBDosto", sans-serif;
+  font-size: 36px;
+
+  background-color: #26250e;
+  color: #DEFA59;
+  text-align: center;
+
+  resize: vertical;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+
+  text-shadow:
+  0 0 2px #9aff17,
+  0 0 3px #93ff17,
+  0 0 3px #8bff64,
+  0 0 2px #a1d111;
 }
 
   
@@ -587,7 +651,24 @@ figcaption {
   });
 })();
 
+// DB Dosto
+(function () {
+  const text = document.getElementById("myFontText_Dosto");
+  const size = document.getElementById("myFontSize_Dosto");
+  const sizeValue = document.getElementById("myFontSizeValue_Dosto");
+  const reset = document.getElementById("myFontReset_Dosto");
 
+  if (!text || !size || !sizeValue || !reset) return;
+
+  size.addEventListener("input", function () {
+    text.style.fontSize = size.value + "px";
+    sizeValue.textContent = size.value + "px";
+  });
+
+  reset.addEventListener("click", function () {
+    text.value = "";
+  });
+})();
 
 </script>
 
